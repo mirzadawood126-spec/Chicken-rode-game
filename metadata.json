@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Chicken Road Adventure",
+  "description": "Guide a cute cartoon chicken across busy country roads, collect golden coins, dodge cars and trucks, and chase your high score on mobile or desktop.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
